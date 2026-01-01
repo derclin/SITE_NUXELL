@@ -1,0 +1,13 @@
+{
+  "name": "ganify-site",
+  "version": "1.0.0",
+  "description": "Ganify Webflow Ecommerce Website Template with Decap CMS",
+  "scripts": {
+    "build": "node scripts/generate-blog-index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "decap-cms": "^3.0.0"
+  }
+}

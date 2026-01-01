@@ -1,0 +1,23 @@
+<svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-59.8684" y="-59.8684" width="173.737" height="173.737"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(29.93px);clip-path:url(#bgblur_0_232_46923_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_i_232_46923)" data-figma-bg-blur-radius="59.8684">
+<circle cx="27" cy="27" r="27" fill="url(#paint0_linear_232_46923)"/>
+</g>
+<path d="M23.25 15.75V38.25M21.75 15.75H32.25C34.3502 15.75 35.4003 15.75 36.2025 16.1587C36.9081 16.5183 37.4817 17.0919 37.8413 17.7975C38.25 18.5997 38.25 19.6498 38.25 21.75V32.25C38.25 34.3502 38.25 35.4003 37.8413 36.2025C37.4817 36.9081 36.9081 37.4817 36.2025 37.8413C35.4003 38.25 34.3502 38.25 32.25 38.25H21.75C19.6498 38.25 18.5997 38.25 17.7975 37.8413C17.0919 37.4817 16.5183 36.9081 16.1587 36.2025C15.75 35.4003 15.75 34.3502 15.75 32.25V21.75C15.75 19.6498 15.75 18.5997 16.1587 17.7975C16.5183 17.0919 17.0919 16.5183 17.7975 16.1587C18.5997 15.75 19.6498 15.75 21.75 15.75Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<filter id="filter0_i_232_46923" x="-59.8684" y="-59.8684" width="173.737" height="173.737" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1.19737" dy="2.39474"/>
+<feGaussianBlur stdDeviation="4.78947"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.972549 0 0 0 0 0.972549 0 0 0 0 0.972549 0 0 0 0.06 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_232_46923"/>
+</filter>
+<clipPath id="bgblur_0_232_46923_clip_path" transform="translate(59.8684 59.8684)"><circle cx="27" cy="27" r="27"/>
+</clipPath><linearGradient id="paint0_linear_232_46923" x1="8.87919" y1="2.47059e-06" x2="60.4823" y2="7.13819" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2D66FF"/>
+<stop offset="0.910107" stop-color="#AD85FF"/>
+</linearGradient>
+</defs>
+</svg>

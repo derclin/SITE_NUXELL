@@ -1,0 +1,10 @@
+[
+  {
+    "layout": "blog",
+    "title": "Bienvenue sur notre nouveau blog",
+    "date": "2025-01-01T12:00:00.000Z",
+    "thumbnail": "/images/uploads/welcome.jpg",
+    "slug": "2025-01-01-welcome",
+    "body": "Ceci est notre premier article créé avec le CMS.\nIl respecte le design original du site !"
+  }
+]
